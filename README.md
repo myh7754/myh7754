@@ -60,16 +60,6 @@
 
 <br>
 
-## Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=myh7754&show_icons=true&hide=issues&hide_border=true&title_color=1f4e6b&icon_color=1f4e6b&card_width=460" height="165" />
-
-</div>
-
-<br>
-
 ## Contact
 
 [![Blog](https://img.shields.io/badge/Tech%20Blog-FF5A4A?style=for-the-badge&logo=tistory&logoColor=white)](https://myh7754.tistory.com)
